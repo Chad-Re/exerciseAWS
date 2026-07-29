@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Gym Tracker</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Dashboard</h1>
+    <p class="subtitle">Your workout groups, straight from the API.</p>
+
+    <h2>New workout group</h2>
+    <div class="card">
+      <input id="group-name-input" type="text" placeholder="e.g. Push day" />
+      <button class="btn" id="create-group-btn">Create Group</button>
+    </div>
+
+    <h2>Your groups</h2>
+    <div id="groups-list"></div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
